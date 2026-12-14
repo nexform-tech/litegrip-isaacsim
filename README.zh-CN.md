@@ -151,7 +151,3 @@ Isaac Sim 自检（`gripper2/test_gripper2.py`）需要 GPU 和本机 Isaac Sim 
 
 本仓库遵循 NEXFORM ROBOTICS 共享的仓库规范：[`.nexform-standards.json`](.nexform-standards.json) 中的智能体操作规则、
 Conventional Commits，以及每次合并到 `main` 时自动执行的 semantic-release 版本管理。
-
-## 许可证
-
-Copyright © 2026 NEXFORM ROBOTICS。基于 [Apache License 2.0](LICENSE) 授权。
